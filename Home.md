@@ -1,5 +1,5 @@
 Welcome to the dotfiles wiki!
 
-[test.txt](test/test.txt)
+[test.xlsx](test/test.xlsx)
 
-[test.txt](test.txt)
+[test.xlsx](test.xlsx)
